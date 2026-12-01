@@ -1,0 +1,6 @@
+#!/home/amudassar/Documents/Projects/medicat-2.0/.venv/bin/python
+import sys
+from invoke.main import program
+if __name__ == '__main__':
+    sys.argv[0] = sys.argv[0].removesuffix('.exe')
+    sys.exit(program.run())
