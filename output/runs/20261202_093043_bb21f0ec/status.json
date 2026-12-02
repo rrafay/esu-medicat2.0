@@ -1,0 +1,9 @@
+{
+  "stage": "db_connected_no_export",
+  "email_types": [
+    "EMP",
+    "UNIV"
+  ],
+  "email_priority": "preferred_then_EMP_then_UNIV_then_latest",
+  "mode": "check-db"
+}

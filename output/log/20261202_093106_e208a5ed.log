@@ -1,0 +1,14 @@
+2026-12-02 09:31:21,375 INFO Connected directly to ONESIS; Oracle 19.32.0.0.0
+2026-12-02 09:31:23,414 INFO Validated 500 records
+2026-12-02 09:31:24,049 INFO Validated 1000 records
+2026-12-02 09:31:25,747 INFO Validated 1500 records
+2026-12-02 09:31:26,725 INFO Validated 2000 records
+2026-12-02 09:31:27,441 INFO Validated 2500 records
+2026-12-02 09:31:27,954 INFO Validated 3000 records
+2026-12-02 09:31:28,295 INFO Validated 3500 records
+2026-12-02 09:31:28,587 INFO Validated 4000 records
+2026-12-02 09:31:28,847 INFO Validated 4500 records
+2026-12-02 09:31:29,078 INFO Validated 5000 records
+2026-12-02 09:31:29,290 INFO Validated 5500 records
+2026-12-02 09:31:29,519 INFO Validated 5997 records
+2026-12-02 09:31:29,560 INFO Export completed: 5997 records; /home/amudassar/Documents/Projects/medicat-2.0/output/runs/20261202_093106_e208a5ed/ESU_MEDICAT.txt

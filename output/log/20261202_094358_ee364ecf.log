@@ -1,0 +1,4 @@
+2026-12-02 09:44:06,300 ERROR Job failed (ValidationError); stage=started
+2026-12-02 09:44:06,300 ERROR Missing credential: MEDICAT_PASSWORD
+2026-12-02 09:44:06,300 ERROR Retained files: /home/amudassar/Documents/Projects/medicat-2.0/output/runs/20261202_094358_ee364ecf
+2026-12-02 09:44:06,300 ERROR No upload was attempted.

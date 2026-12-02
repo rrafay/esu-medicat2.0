@@ -1,0 +1,16 @@
+{
+  "stage": "export_validated",
+  "email_types": [
+    "EMP",
+    "UNIV"
+  ],
+  "email_priority": "preferred_then_EMP_then_UNIV_then_latest",
+  "mode": "export-only",
+  "records": 5997,
+  "blank_email": 0,
+  "blank_home_phone": 5976,
+  "blank_second_phone": 5833,
+  "blank_address": 12,
+  "blank_class": 0,
+  "sha256": "9a5368b8c338f86ad849d6c2e776e882174b9045c307aeb0c28d01e9fdf6a43d"
+}
